@@ -59,7 +59,7 @@ nav .active, .nav-links .active {
 .profile-img {
     width: 200px;
     height: 200px;
-    border-radius: 50%;
+    border-radius: 25%;
     object-fit: cover;
     margin-bottom: 20px;
     box-shadow: 0 8px 20px rgba(0,0,0,0.2);
@@ -233,3 +233,4 @@ footer {
 @keyframes slideUp {
     to { transform: translateY(0); opacity: 1; }
 }
+
